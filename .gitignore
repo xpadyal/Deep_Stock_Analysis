@@ -1,0 +1,334 @@
+# Stock Agent - Comprehensive .gitignore
+
+# ======================
+# SENSITIVE & ENVIRONMENT
+# ======================
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.example
+env.example
+
+# API Keys and Secrets
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+config/secrets.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# ======================
+# PYTHON & BACKEND
+# ======================
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# pytype
+.pytype/
+
+# ======================
+# NODE.JS & FRONTEND
+# ======================
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Next.js
+.next/
+out/
+build/
+.next
+
+# React
+build/
+
+# Package manager locks (keep package-lock.json but ignore yarn.lock if using npm)
+# yarn.lock
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# ESLint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.test
+.env.production
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# TypeScript
+*.tsbuildinfo
+
+# ======================
+# DEPLOYMENT & PLATFORMS
+# ======================
+# Vercel
+.vercel
+.vercel/
+
+# Netlify
+.netlify/
+
+# AWS
+.aws/
+
+# Docker
+*.log
+.dockerignore
+
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+terraform.tfplan
+
+# ======================
+# DEVELOPMENT TOOLS
+# ======================
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ======================
+# DATA & TEMPORARY FILES
+# ======================
+# Data files
+*.csv
+*.json.bak
+*.xlsx
+*.xls
+data/
+datasets/
+temp/
+tmp/
+
+# Cache
+.cache/
+*.cache
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# ======================
+# MONITORING & ANALYTICS
+# ======================
+# AI/LLM outputs and reports
+*_report.md
+*_analysis.json
+ai_integrity_report_*.json
+sample_ai_output.txt
+
+# Cache and performance files
+cache_performance.json
+monitoring_data/
+
+# ======================
+# OPERATING SYSTEM
+# ======================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# ======================
+# SPECIAL PROJECT FILES
+# ======================
+# Keep important documentation and configuration
+!README.md
+!DEPLOYMENT_PLAN.md
+!DEPLOYMENT_SUMMARY.md
+!AWS_DEPLOYMENT.md
+!AWS_VERCEL_QUICKSTART.md
+!requirements.txt
+!package.json
+!package-lock.json
+!docker-compose.yml
+!nginx/nginx.conf
+!terraform/*.tf
+!terraform/*.tfvars.example
+!scripts/*.sh
+!scripts/*.py
+
+# But ignore specific sensitive configs
+terraform.tfvars
+.env*
+
+# ======================
+# PERFORMANCE & OPTIMIZATION
+# ======================
+# Bundle analyzer
+.bundlestats/
+bundle-stats.json
+.webpack-bundle-analyzer/
+
+# ======================
+# CUSTOM PROJECT IGNORES
+# ======================
+# Stock Agent specific
+llm_data_analysis_report.md
+test_output/
+benchmark_results/

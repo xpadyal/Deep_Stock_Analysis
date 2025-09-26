@@ -1,0 +1,67 @@
+# Copy this file to terraform.tfvars and fill in your actual values
+# terraform.tfvars is gitignored for security
+
+# AWS Configuration
+aws_region  = "us-east-1"
+app_name    = "stock-agent"
+environment = "production"
+
+# Networking
+vpc_cidr               = "10.0.0.0/16"
+public_subnet_cidrs    = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidrs   = ["10.0.3.0/24", "10.0.4.0/24"]
+
+# ECS Configuration
+container_cpu    = 512   # 0.5 vCPU
+container_memory = 1024  # 1 GB RAM
+desired_count    = 2     # Number of running tasks
+min_capacity     = 1     # Minimum tasks for auto scaling
+max_capacity     = 10    # Maximum tasks for auto scaling
+
+# CORS Configuration (update with your Vercel domain)
+cors_origins = "https://your-app.vercel.app,https://your-custom-domain.com"
+
+# Cache Configuration (in seconds)
+cache_ttl_live_prices       = 30    # 30 seconds
+cache_ttl_chart_data        = 300   # 5 minutes
+cache_ttl_popular_stocks    = 300   # 5 minutes
+cache_ttl_technical_analysis = 900  # 15 minutes
+cache_ttl_stock_search      = 600   # 10 minutes
+cache_ttl_market_summary    = 180   # 3 minutes
+
+# Monitoring
+log_retention_days        = 30
+enable_detailed_monitoring = true
+
+# SSL Configuration (optional)
+# domain_name     = "api.yourdomain.com"
+# certificate_arn = "arn:aws:acm:us-east-1:123456789012:certificate/12345678-1234-1234-1234-123456789012"
+
+# ======================
+# SENSITIVE VARIABLES
+# ======================
+# These should be set via environment variables or a separate .tfvars file
+# DO NOT commit these values to version control
+
+# Database Configuration
+database_url = "postgresql://user:password@host:port/database"
+
+# Supabase Configuration
+supabase_url      = "https://your-project.supabase.co"
+supabase_anon_key = "your_supabase_anon_key_here"
+
+# API Keys
+groq_api_key   = "your_groq_api_key_here"
+tavily_api_key = "your_tavily_api_key_here"
+
+# Security
+secret_key = "your_very_secure_secret_key_here_at_least_32_characters"
+
+# Additional Tags
+tags = {
+  Project     = "Stock Agent"
+  Owner       = "Your Name"
+  Environment = "production"
+  ManagedBy   = "Terraform"
+  CostCenter  = "Engineering"
+}
