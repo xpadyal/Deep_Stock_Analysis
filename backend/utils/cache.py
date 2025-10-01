@@ -193,3 +193,5 @@ CACHE_CONFIGS = {
 def get_cache_ttl(data_type: str) -> int:
     """Get TTL for a specific data type"""
     return CACHE_CONFIGS.get(data_type, 300)  # Default 5 minutes
+
+

@@ -208,3 +208,5 @@ jobs:
         echo "🧹 Cleaning up old container images"
         # Add cleanup logic for old container images
         # This helps manage storage costs in container registries
+
+
